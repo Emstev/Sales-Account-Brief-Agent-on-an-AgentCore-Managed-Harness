@@ -10,11 +10,12 @@ Built as a Cloudboosta lab on **Amazon Bedrock AgentCore** (managed harness and 
 
 ![Architecture](briefpage.png)
 
+
 ![Architecture](sources.png)
 
 ---
 
-## The story (in plain English)
+## The story 
 
 **Brightlane**, a UK software company, has a small sales team. Before each first meeting, a salesperson spends about an hour reading a prospect's website and news, then writes a brief.
 
