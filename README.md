@@ -10,8 +10,9 @@ Built as a Cloudboosta lab on **Amazon Bedrock AgentCore** (managed harness and 
 
 ![Architecture](briefpage.png)
 
-
 ![Architecture](sources.png)
+
+![Architecture](traces.png)
 
 ---
 
